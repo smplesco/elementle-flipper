@@ -29,3 +29,5 @@ A solid box is a match. An outlined box is close: within 5 for the number, withi
 The Daily changes at midnight UTC. Set your time zone in Settings, and update it when your clock changes for summer time.
 
 **Dim ruled out** in Settings hides elements that your clues have already ruled out. It makes the game a lot easier.
+
+The large lettering is made from the Archivo typeface, under the SIL Open Font License.
